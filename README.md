@@ -3,6 +3,7 @@
 本仓库是团队对 ICML 2026 论文 **《Dissect and Prune: Enhancing Robustness in AI-Generated Image Detection》（DEAR）** 的复现与改进项目。
 
 - 官方代码：<https://github.com/anti-fake/dear> ｜ 官方原版 README 保留在 [`README_official.md`](README_official.md)
+- 仓库地址：<https://github.com/YOPTLAN/dear-reproduction-team>（队友拉取：git clone https://github.com/YOPTLAN/dear-reproduction-team.git）
 - 报告文档：`docs_submission/`（Word / PDF 报告、代码展示文档、结果汇总、答辩注意事项）
 - **已内置**：改进模块训练好的小型权重（每个仅几 MB，位于 `results_improved_mix/`）和 10 张演示图（`demo_samples/`）——队友 clone 后**只需下载官方 DEAR-c 基座权重（94 MB）即可立刻跑改进模型 demo，无需下载 30 GB 数据集**。
 
