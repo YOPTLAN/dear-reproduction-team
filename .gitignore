@@ -1,0 +1,15 @@
+# Virtual env & caches
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Big data & base checkpoints (download from official sources; see README)
+data/
+data_aux/
+downloads/
+checkpoints/
+feature_cache_dear_c.pt
+
+# Large trained backbones (never commit >50MB weights)
+checkpoints/**/*.pth
